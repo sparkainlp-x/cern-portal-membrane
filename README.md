@@ -20,6 +20,29 @@ Classical toy simulation of a gated "portal" deposit: aligned help with the secr
 
 Score: **4/4** preregistered hypotheses (see `prereg.md`). Foreign and mimicry arms equal no-correction exactly: fail closed, do no harm. Opening the portal to foreign help drops accuracy below doing nothing.
 
+
+## Metric definitions, failure semantics, scope
+
+- **`acc` is accuracy, nothing else:** fraction of 256 sites whose final
+  sign matches the target, averaged over seeds. Open-portal **0.5136 is
+  accuracy** (chance ~0.50, no-correction 0.6521) — not a coupling ratio,
+  transmittance, entropy budget, or gate weight. An open foreign portal
+  performs worse than doing nothing.
+- **`trusted`:** fraction of 12 steps the gate was open. Foreign and
+  mimicry `trusted = 0.0` is a **hard fail-closed invariant**: any value
+  above 0 is an alert/failure, enforced by `sim.check_fail_closed()`
+  raising `AssertionError` with no tolerance. It is not a soft count.
+- **`observer_diff` / `state_diff`:** mean absolute difference over the
+  **full 16x16 state**, paired same-seed runs with vs without observer.
+  Not a full-state hash and not projected observables only. Read-only
+  diff must be exactly 0.0; the leaky control (0.1275 at sigma=1.0)
+  proves the test detects mutation.
+- **Scope:** classical toy only; CERN/portal/consciousness are metaphors.
+  The bounded-interface lesson is an architecture analogy, not a claim
+  about physical or institutional systems or live infrastructure.
+- Checklist (executable): `GATE_METRICS_CHECKLIST.md` +
+  `test_gate_metrics.py`.
+
 ## Noise observer (measured, n=64/arm, seed sets A 25122000+i / B 25123000+i)
 
 The observer channel now reads through noise: `y_t = x_t + sigma * N(0,1)`
@@ -70,7 +93,7 @@ A 16×16 sign pattern is made doubly symmetric, damaged by flipping 35% of signs
 ```bash
 python3 sim.py              # portal gate results
 python3 noise_observer.py   # noise-observer sweep (merges into results.json)
-python3 -m unittest test_noise_observer -v
+python3 -m unittest test_noise_observer test_gate_metrics -v
 ```
 
 Requires NumPy. Run in that order: `sim.py` rewrites `results.json`,
@@ -82,6 +105,7 @@ then `noise_observer.py` merges its sweep in and also writes
 - `sim.py` — portal gate simulation (AGPL-3.0-only)
 - `noise_observer.py` — sigma sweep, read-only / leaky / sham arms
 - `test_noise_observer.py` — 5 unit tests
+- `test_gate_metrics.py` / `GATE_METRICS_CHECKLIST.md` — metric definitions, fail-closed alert, scope checklist
 - `prereg.md` / `prereg_noise_observer.md` — hypotheses frozen before each run
 - `results.json` — measured output (portal + merged noise observer)
 - `results_noise_observer.json` — noise-observer sweep alone
