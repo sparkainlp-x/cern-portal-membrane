@@ -1,0 +1,291 @@
+{
+  "prereg": "prereg_noise_observer.md",
+  "sigmas": [
+    0.0,
+    0.1,
+    0.3,
+    0.6,
+    1.0
+  ],
+  "seed_sets": {
+    "A": 25122000,
+    "B": 25123000
+  },
+  "n_per_arm": 64,
+  "results": {
+    "A": {
+      "0.0": {
+        "readonly": {
+          "true_acc": 1.0,
+          "est_acc": 1.0,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.0,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "leaky": {
+          "true_acc": 1.0,
+          "est_acc": 1.0,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.0,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "sham": {
+          "true_acc": 1.0,
+          "est_acc": 0.0,
+          "denoised_est_acc": 0.0,
+          "est_sym_error": 0.0,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        }
+      },
+      "0.1": {
+        "readonly": {
+          "true_acc": 1.0,
+          "est_acc": 1.0,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.0564,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "leaky": {
+          "true_acc": 1.0,
+          "est_acc": 1.0,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.0624,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.008604913953157173
+        },
+        "sham": {
+          "true_acc": 1.0,
+          "est_acc": 0.4973,
+          "denoised_est_acc": 0.4937,
+          "est_sym_error": 0.0564,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        }
+      },
+      "0.3": {
+        "readonly": {
+          "true_acc": 1.0,
+          "est_acc": 0.999,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.1693,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "leaky": {
+          "true_acc": 1.0,
+          "est_acc": 0.9945,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.1879,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.02666789636866326
+        },
+        "sham": {
+          "true_acc": 1.0,
+          "est_acc": 0.4973,
+          "denoised_est_acc": 0.4937,
+          "est_sym_error": 0.1693,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        }
+      },
+      "0.6": {
+        "readonly": {
+          "true_acc": 1.0,
+          "est_acc": 0.9327,
+          "denoised_est_acc": 0.9978,
+          "est_sym_error": 0.3386,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "leaky": {
+          "true_acc": 1.0,
+          "est_acc": 0.9013,
+          "denoised_est_acc": 0.9937,
+          "est_sym_error": 0.3803,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.05944554399582397
+        },
+        "sham": {
+          "true_acc": 1.0,
+          "est_acc": 0.4973,
+          "denoised_est_acc": 0.4937,
+          "est_sym_error": 0.3386,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        }
+      },
+      "1.0": {
+        "readonly": {
+          "true_acc": 1.0,
+          "est_acc": 0.8139,
+          "denoised_est_acc": 0.9629,
+          "est_sym_error": 0.5643,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "leaky": {
+          "true_acc": 0.9914,
+          "est_acc": 0.769,
+          "denoised_est_acc": 0.9167,
+          "est_sym_error": 0.6524,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.1274621074113833
+        },
+        "sham": {
+          "true_acc": 1.0,
+          "est_acc": 0.4973,
+          "denoised_est_acc": 0.4937,
+          "est_sym_error": 0.5643,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        }
+      }
+    },
+    "B": {
+      "0.0": {
+        "readonly": {
+          "true_acc": 1.0,
+          "est_acc": 1.0,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.0,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "leaky": {
+          "true_acc": 1.0,
+          "est_acc": 1.0,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.0,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "sham": {
+          "true_acc": 1.0,
+          "est_acc": 0.0,
+          "denoised_est_acc": 0.0,
+          "est_sym_error": 0.0,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        }
+      },
+      "0.1": {
+        "readonly": {
+          "true_acc": 1.0,
+          "est_acc": 1.0,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.057,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "leaky": {
+          "true_acc": 1.0,
+          "est_acc": 1.0,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.0631,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.008689607545036039
+        },
+        "sham": {
+          "true_acc": 1.0,
+          "est_acc": 0.5037,
+          "denoised_est_acc": 0.5054,
+          "est_sym_error": 0.057,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        }
+      },
+      "0.3": {
+        "readonly": {
+          "true_acc": 1.0,
+          "est_acc": 0.9985,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.1711,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "leaky": {
+          "true_acc": 1.0,
+          "est_acc": 0.9944,
+          "denoised_est_acc": 1.0,
+          "est_sym_error": 0.1898,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.02687121231480341
+        },
+        "sham": {
+          "true_acc": 1.0,
+          "est_acc": 0.5037,
+          "denoised_est_acc": 0.5054,
+          "est_sym_error": 0.1711,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        }
+      },
+      "0.6": {
+        "readonly": {
+          "true_acc": 1.0,
+          "est_acc": 0.931,
+          "denoised_est_acc": 0.9985,
+          "est_sym_error": 0.3421,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "leaky": {
+          "true_acc": 1.0,
+          "est_acc": 0.8981,
+          "denoised_est_acc": 0.9932,
+          "est_sym_error": 0.3838,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.059655158055743465
+        },
+        "sham": {
+          "true_acc": 1.0,
+          "est_acc": 0.5037,
+          "denoised_est_acc": 0.5054,
+          "est_sym_error": 0.3421,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        }
+      },
+      "1.0": {
+        "readonly": {
+          "true_acc": 1.0,
+          "est_acc": 0.8149,
+          "denoised_est_acc": 0.9648,
+          "est_sym_error": 0.5702,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        },
+        "leaky": {
+          "true_acc": 0.9917,
+          "est_acc": 0.7718,
+          "denoised_est_acc": 0.9221,
+          "est_sym_error": 0.6573,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.12687458993363782
+        },
+        "sham": {
+          "true_acc": 1.0,
+          "est_acc": 0.5037,
+          "denoised_est_acc": 0.5054,
+          "est_sym_error": 0.5702,
+          "denoised_sym_error": 0.0,
+          "state_diff": 0.0
+        }
+      }
+    }
+  },
+  "checks": {
+    "H1_readonly_diff_exactly_0": true,
+    "H2_true_acc_identical_across_sigma": true,
+    "H3_est_acc_degrades_0.05": true,
+    "H4_denoised_recovers_0.03": true,
+    "H5_leaky_detectable": true,
+    "H6_sham_chance": true
+  },
+  "score": "6/6",
+  "limits": "Read-only diff 0.0 by construction (separate RNG, no write path); leaky control proves the test can fail. Denoised symmetry error 0 is tautological (mirror averaging). Aligned help carries the truth; true acc is a ceiling. Classical toy; CERN/portal/consciousness metaphors only."
+}
